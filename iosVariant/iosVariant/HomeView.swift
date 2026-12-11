@@ -215,11 +215,7 @@ struct HomeView: View {
       )
 
     case .settings:
-      placeholderView(
-        title: "Settings",
-        message: "Manage your Variant preferences here.",
-        image: "gear"
-      )
+      CatalogSettingsView()
     }
   }
 
